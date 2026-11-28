@@ -1,0 +1,5 @@
+unpick v4
+
+group double
+   @scope class net.minecraft.world.entity.ai.attributes.Attributes
+   net.minecraft.world.entity.ai.attributes.Attributes.DEFAULT_ATTACK_SPEED
